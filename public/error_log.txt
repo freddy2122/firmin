@@ -1,0 +1,201 @@
+[07-Sep-2025 15:26:17 UTC] PHP Warning:  require_once(/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php): Failed to open stream: No such file or directory in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 15:26:17 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php:23
+Stack trace:
+#0 /home/u575974999/domains/reussiratoutprix.com/public_html/public/index.php(14): require()
+#1 {main}
+  thrown in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 15:28:59 UTC] PHP Warning:  require_once(/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php): Failed to open stream: No such file or directory in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 15:28:59 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php:23
+Stack trace:
+#0 /home/u575974999/domains/reussiratoutprix.com/public_html/public/index.php(14): require()
+#1 {main}
+  thrown in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 15:30:20 UTC] PHP Warning:  require_once(/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php): Failed to open stream: No such file or directory in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 15:30:20 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php:23
+Stack trace:
+#0 /home/u575974999/domains/reussiratoutprix.com/public_html/public/index.php(14): require()
+#1 {main}
+  thrown in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 15:30:26 UTC] PHP Warning:  require_once(/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php): Failed to open stream: No such file or directory in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 15:30:26 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php:23
+Stack trace:
+#0 /home/u575974999/domains/reussiratoutprix.com/public_html/public/index.php(14): require()
+#1 {main}
+  thrown in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 15:30:27 UTC] PHP Warning:  require_once(/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php): Failed to open stream: No such file or directory in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 15:30:27 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php:23
+Stack trace:
+#0 /home/u575974999/domains/reussiratoutprix.com/public_html/public/index.php(14): require()
+#1 {main}
+  thrown in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 15:30:42 UTC] PHP Warning:  require_once(/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php): Failed to open stream: No such file or directory in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 15:30:42 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php:23
+Stack trace:
+#0 /home/u575974999/domains/reussiratoutprix.com/public_html/public/index.php(14): require()
+#1 {main}
+  thrown in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 15:43:03 UTC] PHP Warning:  require_once(/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php): Failed to open stream: No such file or directory in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 15:43:03 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php:23
+Stack trace:
+#0 /home/u575974999/domains/reussiratoutprix.com/public_html/public/index.php(14): require()
+#1 {main}
+  thrown in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 15:43:10 UTC] PHP Warning:  require_once(/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php): Failed to open stream: No such file or directory in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 15:43:10 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php:23
+Stack trace:
+#0 /home/u575974999/domains/reussiratoutprix.com/public_html/public/index.php(14): require()
+#1 {main}
+  thrown in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 15:43:13 UTC] PHP Warning:  require_once(/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php): Failed to open stream: No such file or directory in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 15:43:13 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php:23
+Stack trace:
+#0 /home/u575974999/domains/reussiratoutprix.com/public_html/public/index.php(14): require()
+#1 {main}
+  thrown in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 15:43:15 UTC] PHP Warning:  require_once(/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php): Failed to open stream: No such file or directory in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 15:43:15 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php:23
+Stack trace:
+#0 /home/u575974999/domains/reussiratoutprix.com/public_html/public/index.php(14): require()
+#1 {main}
+  thrown in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 15:49:56 UTC] PHP Warning:  require_once(/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php): Failed to open stream: No such file or directory in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 15:49:56 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php:23
+Stack trace:
+#0 /home/u575974999/domains/reussiratoutprix.com/public_html/public/index.php(14): require()
+#1 {main}
+  thrown in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 15:49:58 UTC] PHP Warning:  require_once(/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php): Failed to open stream: No such file or directory in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 15:49:58 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php:23
+Stack trace:
+#0 /home/u575974999/domains/reussiratoutprix.com/public_html/public/index.php(14): require()
+#1 {main}
+  thrown in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 16:37:53 UTC] PHP Warning:  require_once(/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php): Failed to open stream: No such file or directory in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 16:37:53 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php:23
+Stack trace:
+#0 /home/u575974999/domains/reussiratoutprix.com/public_html/public/index.php(14): require()
+#1 {main}
+  thrown in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 16:55:45 UTC] PHP Warning:  require_once(/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php): Failed to open stream: No such file or directory in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 16:55:45 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php:23
+Stack trace:
+#0 /home/u575974999/domains/reussiratoutprix.com/public_html/public/index.php(14): require()
+#1 {main}
+  thrown in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 16:55:46 UTC] PHP Warning:  require_once(/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php): Failed to open stream: No such file or directory in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 16:55:46 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php:23
+Stack trace:
+#0 /home/u575974999/domains/reussiratoutprix.com/public_html/public/index.php(14): require()
+#1 {main}
+  thrown in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 17:21:35 UTC] PHP Warning:  require_once(/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php): Failed to open stream: No such file or directory in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 17:21:35 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php:23
+Stack trace:
+#0 /home/u575974999/domains/reussiratoutprix.com/public_html/public/index.php(14): require()
+#1 {main}
+  thrown in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 17:21:58 UTC] PHP Warning:  require_once(/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php): Failed to open stream: No such file or directory in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 17:21:58 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php:23
+Stack trace:
+#0 /home/u575974999/domains/reussiratoutprix.com/public_html/public/index.php(14): require()
+#1 {main}
+  thrown in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 17:22:00 UTC] PHP Warning:  require_once(/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php): Failed to open stream: No such file or directory in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 17:22:00 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php:23
+Stack trace:
+#0 /home/u575974999/domains/reussiratoutprix.com/public_html/public/index.php(14): require()
+#1 {main}
+  thrown in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 17:22:06 UTC] PHP Warning:  require_once(/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php): Failed to open stream: No such file or directory in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 17:22:06 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php:23
+Stack trace:
+#0 /home/u575974999/domains/reussiratoutprix.com/public_html/public/index.php(14): require()
+#1 {main}
+  thrown in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 17:22:10 UTC] PHP Warning:  require_once(/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php): Failed to open stream: No such file or directory in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 17:22:10 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php:23
+Stack trace:
+#0 /home/u575974999/domains/reussiratoutprix.com/public_html/public/index.php(14): require()
+#1 {main}
+  thrown in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 17:22:16 UTC] PHP Warning:  require_once(/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php): Failed to open stream: No such file or directory in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 17:22:16 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php:23
+Stack trace:
+#0 /home/u575974999/domains/reussiratoutprix.com/public_html/public/index.php(14): require()
+#1 {main}
+  thrown in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 17:22:21 UTC] PHP Warning:  require_once(/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php): Failed to open stream: No such file or directory in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 17:22:21 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php:23
+Stack trace:
+#0 /home/u575974999/domains/reussiratoutprix.com/public_html/public/index.php(14): require()
+#1 {main}
+  thrown in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 17:22:25 UTC] PHP Warning:  require_once(/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php): Failed to open stream: No such file or directory in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 17:22:25 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php:23
+Stack trace:
+#0 /home/u575974999/domains/reussiratoutprix.com/public_html/public/index.php(14): require()
+#1 {main}
+  thrown in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 17:22:37 UTC] PHP Warning:  require_once(/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php): Failed to open stream: No such file or directory in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 17:22:37 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php:23
+Stack trace:
+#0 /home/u575974999/domains/reussiratoutprix.com/public_html/public/index.php(14): require()
+#1 {main}
+  thrown in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 17:53:51 UTC] PHP Warning:  require_once(/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php): Failed to open stream: No such file or directory in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 17:53:51 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php:23
+Stack trace:
+#0 /home/u575974999/domains/reussiratoutprix.com/public_html/public/index.php(14): require()
+#1 {main}
+  thrown in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 17:53:53 UTC] PHP Warning:  require_once(/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php): Failed to open stream: No such file or directory in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 17:53:53 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php:23
+Stack trace:
+#0 /home/u575974999/domains/reussiratoutprix.com/public_html/public/index.php(14): require()
+#1 {main}
+  thrown in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 17:54:05 UTC] PHP Warning:  require_once(/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php): Failed to open stream: No such file or directory in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 17:54:05 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php:23
+Stack trace:
+#0 /home/u575974999/domains/reussiratoutprix.com/public_html/public/index.php(14): require()
+#1 {main}
+  thrown in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 17:57:21 UTC] PHP Warning:  require_once(/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php): Failed to open stream: No such file or directory in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 17:57:21 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php:23
+Stack trace:
+#0 /home/u575974999/domains/reussiratoutprix.com/public_html/public/index.php(14): require()
+#1 {main}
+  thrown in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 17:57:21 UTC] PHP Warning:  require_once(/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php): Failed to open stream: No such file or directory in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 17:57:21 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php:23
+Stack trace:
+#0 /home/u575974999/domains/reussiratoutprix.com/public_html/public/index.php(14): require()
+#1 {main}
+  thrown in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 17:57:23 UTC] PHP Warning:  require_once(/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php): Failed to open stream: No such file or directory in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 17:57:23 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php:23
+Stack trace:
+#0 /home/u575974999/domains/reussiratoutprix.com/public_html/public/index.php(14): require()
+#1 {main}
+  thrown in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 17:57:31 UTC] PHP Warning:  require_once(/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php): Failed to open stream: No such file or directory in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 17:57:31 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php:23
+Stack trace:
+#0 /home/u575974999/domains/reussiratoutprix.com/public_html/public/index.php(14): require()
+#1 {main}
+  thrown in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 17:57:33 UTC] PHP Warning:  require_once(/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php): Failed to open stream: No such file or directory in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 17:57:33 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php:23
+Stack trace:
+#0 /home/u575974999/domains/reussiratoutprix.com/public_html/public/index.php(14): require()
+#1 {main}
+  thrown in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php on line 23
+[07-Sep-2025 18:07:56 UTC] PHP Warning:  require(/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/../symfony/string/Resources/functions.php): Failed to open stream: No such file or directory in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php on line 41
+[07-Sep-2025 18:07:56 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/../symfony/string/Resources/functions.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php:41
+Stack trace:
+#0 /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php(45): {closure}()
+#1 /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/autoload.php(25): ComposerAutoloaderInitc514d8f7b9fc5970bdd94287905ef584::getLoader()
+#2 /home/u575974999/domains/reussiratoutprix.com/public_html/public/index.php(14): require('/home/u57597499...')
+#3 {main}
+  thrown in /home/u575974999/domains/reussiratoutprix.com/public_html/vendor/composer/autoload_real.php on line 41
+[18-Sep-2025 17:22:42 UTC] PHP Fatal error:  Trait "App\Http\Controllers\Illuminate\Support\Facades\Log" not found in /home/u575974999/domains/reussiratoutprix.com/public_html/app/Http/Controllers/PaiementController.php on line 10
